@@ -1,1 +1,1 @@
-Line 1: Feature A change
+Line 1: Feature A + Feature B combined
